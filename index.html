@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site-ul oficial al Organizației Studențești OSF — evenimente, departamente, proiecte, bilete și înscrieri pentru studenți.">
+    <meta name="keywords" content="organizație studențească, voluntariat, studenți, evenimente, FSPAC, Cluj-Napoca">
+    <meta name="author" content="David">
+    <title>OSF | Organizația Studențească</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800&display=swap" rel="stylesheet"> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">  
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .navbar-brand {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .logo-badge {
+            width: 32px;
+            height: 32px;
+            font-size: 1rem;
+        }
+        .carusel-img {
+            height: 70vh;
+            min-height: 400px;
+            max-height: 620px;
+            object-fit: cover;
+            filter: brightness(0.65);
+        }
+
+        .carusel-overlay {
+            background: rgba(15, 23, 42, 0.45);
+            border-radius: 12px;
+            padding: 20px;
+            bottom: 2.5rem;
+        }
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+        .dept-card {
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            background-color: #ffffff;
+        }
+
+        .dept-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        
+        .social-link:hover {
+            color: #ffc107 !important;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+                <span class="logo-badge bg-warning text-dark rounded-circle d-inline-flex align-items-center justify-content-center">O</span>
+                <span>OSF <span class="text-warning">Studenți</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuNavigatieOSF" aria-controls="meniuNavigatieOSF" aria-expanded="false" aria-label="Comută meniul de navigare">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="meniuNavigatieOSF">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#despre">Despre noi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#evenimente">Evenimente &amp; Bilete</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#departamente">Departamente</a></li>
+                    <li class="nav-item"><a class="nav-link " href="#inscriere">Înscriere</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header id="caruselPrincipal">
+        <div id="caruselOrganizatie" class="carousel slide carousel-fade" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#caruselOrganizatie" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#caruselOrganizatie" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#caruselOrganizatie" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#caruselOrganizatie" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                <button type="button" data-bs-target="#caruselOrganizatie" data-bs-slide-to="4" aria-label="Slide 5"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/team-building.jpg" class="d-block w-100 carusel-img" alt="Imagine ce reprezintă prietenie">
+                    <div class="carousel-caption d-md-block carusel-overlay">
+                        <h1 class="display-5 fw-bold">Dăm voce studenților</h1>
+                        <p class="lead">Suntem comunitatea care transformă anii de facultate în experiențe memorabile.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/teamwork1.jpg" class="d-block w-100 carusel-img" alt="Voluntari lucrând împreună">
+                    <div class="carousel-caption d-md-block carusel-overlay">
+                        <h2 class="h1 fw-bold">Proiecte create de studenți</h2>
+                        <p class="lead">Dezvoltă-ți abilitățile practice alături de colegi pasionați.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/workplace-1245776_1920.jpg" class="d-block w-100 carusel-img" alt="Discuții între colegi">
+                    <div class="carousel-caption d-md-block carusel-overlay">
+                        <h2 class="h1 fw-bold">Evenimente și workshop-uri</h2>
+                        <p class="lead">Învățăm de la profesioniști din industrie, direct în campus.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/team-building2.jpg" class="d-block w-100 carusel-img" alt="Grup de tineri">
+                    <div class="carousel-caption d-md-block carusel-overlay">
+                        <h2 class="h1 fw-bold">Prietenii care rămân</h2>
+                        <p class="lead">Seri de jocuri, drumeții și team-building-uri în fiecare semestru.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/volunteer1.jpg" class="d-block w-100 carusel-img" alt="Voluntari implicați într-o acțiune caritabilă pentru comunitate">
+                    <div class="carousel-caption d-md-block carusel-overlay">
+                        <h2 class="h1 fw-bold">Implicare în comunitate</h2>
+                        <p class="lead">Campanii umanitare și proiecte cu impact real în orașul nostru.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#caruselOrganizatie" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterioara</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#caruselOrganizatie" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Următoarea</span>
+            </button>
+        </div>
+    </header>
+    <section id="despre" class="py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-12 col-lg-6">
+                    <img src="img/team-work1.jpg" class="img-fluid rounded-4 shadow" alt="Strângere de mână">
+                </div>
+                <div class="col-12 col-lg-6">
+                    <h2 class="fw-bold mb-3">Despre organizația noastră</h2>
+                    <h3 class="h5 text-warning-emphasis fw-semibold mb-2">Misiunea noastră</h3>
+                    <p class="text-muted">
+                        Înființată de studenți pentru studenți, Organizația Studențească OSF își propune să conecteze viața academică cu experiența practică. Oferim un spațiu sigur în care îți poți testa ideile și îți poți face prieteni noi.
+                    </p>
+                    <h3 class="h5 text-warning-emphasis fw-semibold mb-2 mt-3">Ce ne recomandă?</h3>
+                    <p class="text-muted mb-2">
+                        În fiecare an organizăm peste 20 de evenimente culturale, academice și caritabile, colaborând cu profesori, companii locale și alte organizații de tineret din Cluj-Napoca.
+                    </p>
+                    <ul class="text-muted mb-0">
+                        <li>Peste 150 de voluntari activi în fiecare an</li>
+                        <li>Workshop-uri practice cu invitați din industrie</li>
+                        <li>O comunitate prietenoasă și deschisă tuturor studenților</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="evenimente" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Evenimente &amp; Bilete</h2>
+                <p class="text-muted">Rezervă-ți locul la următoarele activități organizate de OSF.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/teamwork-3.jpg" class="card-img-top" alt="Conferință">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-success">Disponibil</span>
+                                <span class="fw-bold text-primary">25 lei / bilet</span>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">Zilele Carierei</h3>
+                            <p class="card-text text-muted">Acces la conferințe, ateliere de CV și sesiuni de networking direct cu angajatori.</p>
+                            <a href="#inscriere" class="btn btn-outline-dark mt-auto">Rezervă bilet</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/friendship.jpg" class="card-img-top" alt="Grup de studenți socializând">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-warning text-dark">Ultimele locuri</span>
+                                <span class="fw-bold text-primary">15 lei / ședință</span>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">Seara de Board Games</h3>
+                            <p class="card-text text-muted">O seară relaxantă cu zeci de jocuri de societate, ceai cald și premii pentru câștigători.</p>
+                            <a href="#inscriere" class="btn btn-outline-dark mt-auto">Rezervă loc</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/priscilla-du-preez-XkKCui44iM0-unsplash.jpg" class="card-img-top" alt="Studenți participând la un atelier practic de comunicare">
+                        <div class="card-body d-flex flex-column">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-danger">Ofertă specială</span>
+                                <span class="fw-bold text-primary">Gratuit / membri</span>
+                            </div>
+                            <h3 class="h5 card-title fw-bold">Atelier de Public Speaking</h3>
+                            <p class="card-text text-muted">Workshop practic de 3 ore despre cum să ții prezentări convingătoare în fața publicului.</p>
+                            <a href="#inscriere" class="btn btn-outline-dark mt-auto">Înscrie-te</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="departamente" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Departamentele noastre</h2>
+                <p class="text-muted">Alege echipa în care vrei să te implici ca voluntar.</p>
+            </div>
+            <div class="row g-4 text-center">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="p-4 border rounded-4 h-100 dept-card">
+                        <i class="bi bi-megaphone fs-1 text-warning mb-2 d-block"></i>
+                        <h3 class="h5 fw-bold">PR &amp; Comunicare</h3>
+                        <p class="text-muted small mb-0">Gestionarea paginilor de social media, redactarea articolelor și promovarea proiectelor.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="p-4 border rounded-4 h-100 dept-card">
+                        <i class="bi bi-palette fs-1 text-warning mb-2 d-block"></i>
+                        <h3 class="h5 fw-bold">Design &amp; Foto</h3>
+                        <p class="text-muted small mb-0">Crearea afișelor, identității vizuale și realizarea fotografiilor de la evenimente.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="p-4 border rounded-4 h-100 dept-card">
+                        <i class="bi bi-people fs-1 text-warning mb-2 d-block"></i>
+                        <h3 class="h5 fw-bold">Resurse Umane</h3>
+                        <p class="text-muted small mb-0">Recrutarea noilor membri, organizarea team-building-urilor și motivarea echipei.</p>
+                    </div>
+                </div>
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="p-4 border rounded-4 h-100 dept-card">
+                        <i class="bi bi-briefcase fs-1 text-warning mb-2 d-block"></i>
+                        <h3 class="h5 fw-bold">Parteneriate</h3>
+                        <p class="text-muted small mb-0">Relația cu sponsorii, atragerea de fonduri și colaborările cu mediul de afaceri.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="inscriere" class="py-5">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+                <div class="col-12 col-lg-5">
+                    <h2 class="fw-bold mb-3">Hai în echipa noastră!</h2>
+                    <h3 class="h5 text-warning mb-2">Cum devii voluntar?</h3>
+                    <p class="text-light opacity-75">
+                        Completează formularul alăturat și te vom contacta pentru o scurtă întâlnire de cunoaștere cu coordonatorul departamentului dorit.
+                    </p>
+                    <p class="text-light opacity-75 mb-0">
+                        Nu ai nevoie de experiență anterioară — contează doar dorința de a învăța și de a te implica!
+                    </p>
+                </div>
+                <div class="col-12 col-lg-7">
+                    <form class="bg-white text-dark p-4 rounded-4 shadow">
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <label for="nume" class="form-label fw-semibold">Nume complet</label>
+                                <input type="text" class="form-control" id="nume" placeholder="Ex: Andrei Popescu" required>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label for="email" class="form-label fw-semibold">Adresă de e-mail</label>
+                                <input type="email" class="form-control" id="email" placeholder="andrei@student.ro" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="optiune" class="form-label fw-semibold">Vreau să mă înscriu la</label>
+                                <select class="form-select" id="optiune">
+                                    <option selected>Voluntariat într-un departament</option>
+                                    <option value="cariera">Zilele Carierei (25 lei)</option>
+                                    <option value="boardgames">Seara de Board Games (15 lei)</option>
+                                    <option value="public">Atelier de Public Speaking (Gratuit)</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="mesaj" class="form-label fw-semibold">Mesajul tău</label>
+                                <textarea class="form-control" id="mesaj" rows="3" placeholder="Scrie câteva cuvinte despre tine..."></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-warning fw-bold w-100">Trimite formularul</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="py-4 bg-black text-white-50">
+        <div class="container">
+            <div class="row g-3 align-items-center text-center text-md-start">
+                <div class="col-12 col-md-4">
+                    <p class="mb-0 text-white fw-semibold">Organizația Studențească OSF</p>
+                    <p class="small mb-0">&copy; 2026 Toate drepturile rezervate.</p>
+                </div>
+                <div class="col-12 col-md-4 text-center">
+                    <p class="small mb-1"><i class="bi bi-envelope me-1"></i> contact@osf-studenti.ro</p>
+                    <p class="small mb-0"><i class="bi bi-geo-alt me-1"></i> Str. General Traian Moșoiu, nr. 71, Cluj-Napoca</p>
+                </div>
+                <div class="col-12 col-md-4 text-md-end">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="text-white-50 fs-4 me-3 social-link" aria-label="Facebook OSF"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="text-white-50 fs-4 me-3 social-link" aria-label="Instagram OSF"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="text-white-50 fs-4 me-3 social-link" aria-label="LinkedIn OSF"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="text-white-50 fs-4 social-link" aria-label="YouTube OSF"><i class="bi bi-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
